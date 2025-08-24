@@ -3,7 +3,7 @@
 Sou desenvolvedora em aprendizado, apaixonada por **tecnologia, design e desenvolvimento web**.  
 Atualmente estudando **HTML, CSS, JavaScript**, com foco em construir projetos práticos e criativos.  
 
-## 🚀 Tecnologias que uso
+## 🚀 Tecnologias
 <div style="display: flex; gap: 10px;">
   <img src="https://skillicons.dev/icons?i=html" alt="HTML" width="40"/>
   <img src="https://skillicons.dev/icons?i=css" alt="CSS" width="40"/>
