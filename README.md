@@ -1,16 +1,36 @@
-## Hi there 👋
+# 👋 Olá, eu sou a Fernanda!
 
-<!--
-**fernandlvs/fernandlvs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou desenvolvedora em aprendizado, apaixonada por **tecnologia, design e desenvolvimento web**.  
+Atualmente estudando **HTML, CSS, JavaScript**, com foco em construir projetos práticos e criativos.  
 
-Here are some ideas to get you started:
+## 🚀 Tecnologias que uso
+<div style="display: flex; gap: 10px;">
+  <img src="https://skillicons.dev/icons?i=html" alt="HTML" width="40"/>
+  <img src="https://skillicons.dev/icons?i=css" alt="CSS" width="40"/>
+  <img src="https://skillicons.dev/icons?i=javascript" alt="JavaScript" width="40"/>
+  <img src="https://skillicons.dev/icons?i=python" alt="Python" width="40"/>
+  <img src="https://skillicons.dev/icons?i=github" alt="GitHub" width="40"/>
+  <img src="https://skillicons.dev/icons?i=vscode" alt="VS Code" width="40"/>
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+## 📌 Projetos em destaque
+- 🐾 [**Petshop Lobo LTDA**](https://github.com/fernandlvs/Petshop)  
+  Site responsivo para petshop, com apresentação de serviços e contato direto.
+
+
+## 📊 Estatísticas do GitHub
+<div>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=fernandlvs&show_icons=true&theme=tokyonight"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fernandlvs&layout=compact&theme=tokyonight"/>
+</div>
+
+
+## 📫 Como me encontrar
+- ✉️ Email: **fernanda.alvs2@gmail.com**  
+- 💼 [LinkedIn](www.linkedin.com/in/fernanda-alves-6740671b6)  
+- 🐙 [GitHub](https://github.com/fernandlvs)  
+
+
+✨ Obrigada por visitar meu perfil ✨
+
